@@ -6,7 +6,7 @@ Here will be a documentation Wiki.
 
 ["](quote)
 
-[.wordlists](dot-WORDLISTS)
+[.wordlists](dot‐WORDLISTS)
 
 [vocabulary](VOCABULARY)
 
