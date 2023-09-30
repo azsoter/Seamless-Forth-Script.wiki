@@ -19,5 +19,7 @@ Here is a list of non-standard words and their use.
 
 [.wordlists](dot‐WORDLISTS)
 
+[help](HELP)
+
 [vocabulary](VOCABULARY)
 
