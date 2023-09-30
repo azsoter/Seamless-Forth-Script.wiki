@@ -1,4 +1,4 @@
-The Seamless Forth Scripting Engine
+# The Seamless Forth Scripting Engine
 
 The Seamless Forth Scripting Engine is a forth system that is meant to be embedded inside
 some larger C program. It is aimed at making the integration as easy as possible by
