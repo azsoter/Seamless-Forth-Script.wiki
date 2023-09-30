@@ -1,0 +1,6 @@
+# vocabulary
+
+A non-standard word.
+Syntax: `vocabulary name`
+Create a wordlist and a corresponding name (called a vocabulary).
+The run-time action when name is executed is to replace the first-searched wordlist in the search order by this wordlist.
